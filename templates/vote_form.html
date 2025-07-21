@@ -1,0 +1,22 @@
+{% extends "base_voting.html" %}
+
+{% block title %}Vote{% endblock %}
+
+{% block content %}
+<div class="card p-4 shadow-sm">
+    <h2 class="card-title text-center mb-4">Cast Your Vote</h2>
+    <form method="POST" action="{{ url_for('vote_form') }}">
+        <div class="mb-4">
+            {% for key, option in options.items() %}
+            <div class="form-check p-3 mb-2 border rounded">
+                <input class="form-check-input" type="radio" name="vote_option" id="voteOption{{ loop.index }}" value="{{ key }}" required>
+                <label class="form-check-label fs-5" for="voteOption{{ loop.index }}">
+                    {{ option.name }}
+                </label>
+            </div>
+            {% endfor %}
+        </div>
+        <button type="submit" class="btn btn-primary w-100 btn-lg"><i class="fas fa-check-circle me-2"></i>Submit Vote</button>
+    </form>
+</div>
+{% endblock %}

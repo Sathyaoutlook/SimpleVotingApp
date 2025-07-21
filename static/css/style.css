@@ -1,0 +1,32 @@
+body {
+    background-color: #f0f5f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.container {
+    max-width: 700px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.card {
+    border: none;
+    border-radius: 1rem;
+    box-shadow: 0 0.6rem 1.2rem rgba(0,0,0,.1);
+}
+
+.result-bar {
+    height: 25px;
+    background-color: #007bff;
+    border-radius: 5px;
+    margin-top: 5px;
+}
+
+.result-item {
+    padding: 10px 0;
+    border-bottom: 1px dashed #e9ecef;
+}
+
+.result-item:last-child {
+    border-bottom: none;
+}

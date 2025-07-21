@@ -1,0 +1,15 @@
+{% extends "base_voting.html" %}
+
+{% block title %}Welcome{% endblock %}
+
+{% block content %}
+<div class="jumbotron text-center bg-white p-5 rounded shadow-sm">
+    <h1 class="display-4">Welcome to the Simple Voting App!</h1>
+    <p class="lead">Cast your vote and see the live results.</p>
+    <hr class="my-4">
+    <div class="d-grid gap-2 col-md-8 mx-auto">
+        <a class="btn btn-primary btn-lg" href="{{ url_for('vote_form') }}" role="button"><i class="fas fa-vote-yea me-2"></i>Vote Now!</a>
+        <a class="btn btn-outline-secondary btn-lg" href="{{ url_for('results') }}" role="button"><i class="fas fa-chart-bar me-2"></i>View Results</a>
+    </div>
+</div>
+{% endblock %}
